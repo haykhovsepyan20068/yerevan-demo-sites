@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eni Premium Bakery — հացատուն Նորաշենում, Երևան</title>
+<meta name="description" content="Eni հացատուն Աջափնյակում՝ հաց, լավաշ, կարկանդակներ, խաչապուրի, պատվերով տորթեր և ֆուրշետ առաքումով։ Նորաշեն 39/1, հեռ. 033 34 33 10։">
+<meta property="og:title" content="Eni Premium Bakery">
+<meta property="og:image" content="img/cake.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Golos+Text:wght@400;500;600&family=Noto+Sans+Armenian:wght@400;500;600;700&family=Noto+Serif+Armenian:wght@500;600&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Eni Premium Bakery","telephone":"+37433343310","image":"img/cake.webp","address":{"@type":"PostalAddress","streetAddress":"Norashen 39/1","addressLocality":"Yerevan","addressCountry":"AM"},"openingHours":"Mo-Su 08:00-22:30","sameAs":["https://www.instagram.com/eni_premium_bakery/"]}</script>
+<style>
+:root{
+  --ganache:#24140d;   /* тёмный шоколад: фон тёмных секций */
+  --cocoa:#4a2a1c;     /* подложки и линии на тёмном */
+  --crust:#d9a35b;     /* золотистая корочка: акцент, кнопки */
+  --flour:#fffcf8;     /* светлые секции */
+  --glaze:#eadccb;     /* линии на светлом */
+  --ink:#2b1a12;       /* текст на светлом */
+  --milk:#f3e9dd;      /* текст на тёмном */
+  --muted-d:#b9a493;
+  --muted-l:#7a6557;
+  --serif:'Cormorant','Noto Serif Armenian','Times New Roman',serif;
+  --sans:'Golos Text','Noto Sans Armenian','Segoe UI',Arial,sans-serif;
+  --wrap:1200px;
+  --pad:max(20px,env(safe-area-inset-left));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--flour);color:var(--ink);font:400 17px/1.6 var(--sans)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--crust);outline-offset:4px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+
+/* ---------- шапка ---------- */
+.top{position:absolute;inset:0 0 auto;z-index:5;color:var(--milk)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font:600 34px/1 var(--serif);letter-spacing:.01em}
+.brand span{font:italic 500 17px/1 var(--serif);color:var(--muted-d)}
+.nav{display:flex;gap:28px;font-size:15px}
+.nav a{text-decoration:none;color:var(--muted-d);transition:color .2s}
+.nav a:hover{color:var(--milk)}
+.top .right{display:flex;align-items:center;gap:12px}
+.top .lang{--lang-line:rgba(243,233,221,.25);--lang-on:rgba(243,233,221,.16)}
+.top .call{font-weight:600;font-size:15px;text-decoration:none;font-variant-numeric:tabular-nums;border:1px solid rgba(243,233,221,.28);border-radius:999px;padding:10px 18px;transition:border-color .2s,background .2s}
+.top .call:hover{border-color:var(--crust);background:rgba(217,163,91,.12)}
+@media(max-width:900px){.nav{display:none}}
+@media(max-width:520px){.top .call{display:none}}
+
+/* ---------- первый экран ---------- */
+.hero{background:var(--ganache);color:var(--milk);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:min(100svh,920px);padding-top:120px;padding-bottom:72px}
+.hero h1{font:500 clamp(54px,8.4vw,128px)/.9 var(--serif);letter-spacing:-.02em;margin:0 0 30px;text-wrap:balance}
+.hero h1 em{display:block;font-style:italic;color:var(--crust)}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted-d);max-width:40ch;margin:0 0 36px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 var(--sans);text-decoration:none;border-radius:999px;padding:18px 28px;transition:transform .2s,background .2s}
+.btn.gold{background:var(--crust);color:var(--ganache)}
+.btn.gold:hover{background:#e6b46e;transform:translateY(-1px)}
+.btn.line{border:1px solid rgba(243,233,221,.3);color:var(--milk)}
+.btn.line:hover{border-color:var(--milk)}
+.facts{display:flex;gap:40px;margin-top:56px;padding-top:26px;border-top:1px solid var(--cocoa);font-size:15px;color:var(--muted-d)}
+.facts strong{display:block;font:500 26px/1.1 var(--serif);color:var(--milk);margin-bottom:4px}
+.hero figure{margin:0;position:relative;justify-self:end;width:100%;max-width:520px}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:260px 260px 6px 6px}
+.hero figcaption{position:absolute;left:-28px;bottom:40px;background:var(--flour);color:var(--ink);padding:16px 20px;border-radius:6px;font-size:14px;line-height:1.4;max-width:210px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
+.hero figcaption b{display:block;font:600 20px/1.2 var(--serif)}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:96px;min-height:0}
+  .hero figure{justify-self:stretch;max-width:none;order:-1}
+  .hero figure img{aspect-ratio:5/4;border-radius:180px 180px 6px 6px}
+  .hero figcaption{left:14px;bottom:14px}
+  .facts{gap:28px;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lead,.hero .actions,.hero .facts{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .hero .lead{animation-delay:.12s}.hero .actions{animation-delay:.22s}.hero .facts{animation-delay:.32s}
+  .hero figure img{animation:reveal 1.3s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}}
+  @keyframes reveal{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+}
+
+/* ---------- общие заголовки секций ---------- */
+.sec{padding:clamp(80px,11vw,150px) 0}
+.h2{font:500 clamp(40px,5.6vw,76px)/.98 var(--serif);letter-spacing:-.015em;margin:0 0 22px;text-wrap:balance}
+.intro{max-width:46ch;color:var(--muted-l);margin:0}
+
+/* ---------- ассортимент ---------- */
+.menu-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:64px}
+.menu{display:grid;grid-template-columns:5fr 4fr;gap:clamp(32px,5vw,72px);align-items:start}
+.menu .photo{position:sticky;top:32px}
+.menu .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--glaze)}
+.list li{display:grid;gap:6px;padding:26px 0;border-bottom:1px solid var(--glaze)}
+.list h3{font:600 30px/1.1 var(--serif);margin:0}
+.list p{grid-column:1/-1;margin:0;color:var(--muted-l);font-size:16px;max-width:44ch}
+.list .when{font-size:14px;color:var(--muted-l);align-self:center;white-space:nowrap}
+.wrap-photo{margin-top:40px}
+.wrap-photo img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:6px}
+@media(max-width:900px){
+  .menu-head,.menu{grid-template-columns:1fr}
+  .menu .photo{position:static}
+  .menu .photo img{aspect-ratio:4/3}
+}
+
+/* ---------- торты ---------- */
+.cakes{background:var(--ganache);color:var(--milk)}
+.cakes .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;padding:0}
+.cakes .art{min-height:640px;background:url(img/chocolate.webp) center/cover}
+.cakes .txt{padding:clamp(64px,8vw,120px) clamp(24px,6vw,96px);display:flex;flex-direction:column;justify-content:center}
+.cakes .intro{color:var(--muted-d)}
+.steps{list-style:none;counter-reset:s;margin:40px 0 44px;padding:0;display:grid;gap:22px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;color:var(--muted-d)}
+.steps li::before{content:counter(s);font:italic 500 34px/1 var(--serif);color:var(--crust)}
+.steps b{display:block;color:var(--milk);font-weight:600;margin-bottom:2px}
+@media(max-width:900px){
+  .cakes .wrap{grid-template-columns:1fr}
+  .cakes .art{min-height:340px}
+}
+
+/* ---------- фуршет ---------- */
+.party-grid{display:grid;grid-template-columns:7fr 5fr;gap:20px;margin-top:56px}
+.party-grid img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.party-grid figure{margin:0}
+.party-grid .tall img{aspect-ratio:4/5}
+.party-side{display:grid;grid-template-rows:auto 1fr;gap:20px}
+.party-side img{aspect-ratio:1/1}
+.note{background:#f6ede2;border-radius:6px;padding:28px 28px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.note p{margin:0;font:500 25px/1.25 var(--serif)}
+.btn.dark{background:var(--ganache);color:var(--milk);align-self:flex-start}
+.btn.dark:hover{background:var(--cocoa)}
+@media(max-width:900px){.party-grid{grid-template-columns:1fr}.party-side{grid-template-rows:auto}}
+
+/* ---------- контакты ---------- */
+.visit{background:#f6ede2}
+.visit .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,88px);align-items:center}
+.rows{margin:36px 0 0;display:grid;gap:0;border-top:1px solid var(--glaze)}
+.rows div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--glaze)}
+.rows dt{color:var(--muted-l);font-size:15px}
+.rows dd{margin:0;font-weight:500}
+.rows a{text-decoration:none;font-variant-numeric:tabular-nums}
+.rows a:hover{color:#9a6420}
+.map{border-radius:6px;overflow:hidden;aspect-ratio:6/5;background:var(--glaze)}
+.map iframe{width:100%;height:100%;border:0;filter:sepia(.25) saturate(.85)}
+@media(max-width:900px){.visit .wrap{grid-template-columns:1fr}.rows div{grid-template-columns:110px 1fr}}
+
+/* ---------- подвал ---------- */
+footer{background:var(--ganache);color:var(--muted-d);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px}
+footer .brand b{color:var(--milk);font-size:28px}
+footer a{text-decoration:none}footer a:hover{color:var(--milk)}
+
+/* ---------- кнопка звонка на телефоне ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:10px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:rgba(36,20,13,.94);backdrop-filter:blur(10px)}
+.bar .btn{flex:1;justify-content:center;padding:16px}
+@media(max-width:700px){.bar{display:flex}footer .wrap{padding-bottom:110px}}
+
+/* армянский: слова длиннее, шрифт без кириллической узкой формы */
+html[lang=hy] .hero h1{font-size:clamp(40px,6.4vw,96px);line-height:1.02;letter-spacing:-.01em}
+html[lang=hy] .h2{font-size:clamp(32px,4.4vw,60px);line-height:1.08}
+html[lang=hy] .list h3{font-size:26px}
+.hero h1,.h2{overflow-wrap:break-word;hyphens:auto}
+
+.lang{display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--lang-line,rgba(127,127,127,.35))}
+.lang button{font:600 12px/1 var(--sans);letter-spacing:.02em;color:inherit;opacity:.6;background:none;border:0;border-radius:999px;padding:7px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{opacity:1;background:var(--lang-on,rgba(127,127,127,.22))}
+.lang button:hover{opacity:1}</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" data-ta="aria-label:top" aria-label="Eni Premium Bakery, դեպի վեր"><b>Eni</b><span>premium bakery</span></a>
+    <nav class="nav" data-ta="aria-label:nav_l" aria-label="Բաժիններ">
+      <a href="#menu"><span data-t="n1">Թխվածքներ</span></a><a href="#cakes"><span data-t="n2">Տորթեր պատվերով</span></a><a href="#party"><span data-t="n3">Ֆուրշետ</span></a><a href="#visit"><span data-t="n4">Հասցե</span></a>
+    </nav>
+    <div class="right"><div class="lang" role="group" aria-label="Language"><button type="button" data-l="hy" aria-pressed="true">Հայ</button><button type="button" data-l="ru" aria-pressed="false">Рус</button><button type="button" data-l="en" aria-pressed="false">Eng</button></div><a class="call" href="tel:+37433343310">033 34 33 10</a></div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1 data-t="h1">Մենք թխում ենք <em>երջանկություն</em></h1>
+      <p class="lead"><span data-t="lead">Հացատուն Նորաշենում։ Ամեն օր թարմ հաց, լավաշ, կարկանդակներ և խաչապուրի, իսկ տոնի համար՝ պատվերով տորթ կամ ֆուրշետ առաքումով։</span></p>
+      <div class="actions">
+        <a class="btn gold" href="tel:+37433343310"><span data-t="b_call">Զանգահարել և պատվիրել</span></a>
+        <a class="btn line" href="#menu"><span data-t="b_menu">Դիտել թխվածքները</span></a>
+      </div>
+      <div class="facts">
+        <div><strong>08:00–22:30</strong><span data-t="f1">առանց հանգստյան օրերի</span></div>
+        <div><strong><span data-t="f2a">Նորաշեն 39/1</span></strong><span data-t="f2">Աջափնյակ, Երևան</span></div>
+        <div><strong><span data-t="f3a">Առաքում</span></strong><span data-t="f3">պատվերը՝ հեռախոսով</span></div>
+      </div>
+    </div>
+    <figure>
+      <img src="img/cake.webp" width="1389" height="1674" data-ta="alt:alt_cake" alt="Շոկոլադե տորթի կտոր կրեմով ափսեի վրա" fetchpriority="high">
+      <figcaption><b><span data-t="cap_t">Տորթեր պատվերով</span></b><span data-t="cap">Համը, չափը և մակագրությունը կքննարկենք հեռախոսով</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="menu-head">
+      <h2 class="h2"><span data-t="m_h">Ինչ ենք թխում ամեն օր</span></h2>
+      <p class="intro"><span data-t="m_in">Ցուցափեղկի ամեն ինչ թխում ենք ինքներս։ Եթե շատ է պետք կամ որոշակի ժամի, զանգահարեք նախապես։</span></p>
+    </div>
+    <div class="menu">
+      <figure class="photo" style="margin:0"><img src="img/pirozhki.webp" width="1374" height="1677" data-ta="alt:alt_pir" alt="Կարմրած կարկանդակներ փայտե սկուտեղի վրա, կողքին՝ կաթ" loading="lazy"></figure>
+      <div>
+        <ul class="list">
+          <li><h3><span data-t="i1">Հաց</span></h3><p><span data-t="i1d">Թարմ հաց և բուլկիներ ամեն օր։</span></p></li>
+          <li><h3><span data-t="i2">Լավաշ</span></h3><p><span data-t="i2d">Բարակ հայկական լավաշ։</span></p></li>
+          <li><h3><span data-t="i3">Կարկանդակներ</span></h3><p><span data-t="i3d">Կարմրած փափուկ կարկանդակներ․ միջուկների մասին հարցրեք հացատանը։</span></p></li>
+          <li><h3><span data-t="i4">Խաչապուրի</span></h3><p><span data-t="i4d">Պանրով, նախաճաշին կամ արագ խորտիկի համար։</span></p></li>
+          <li><h3><span data-t="i5">Ռոլլեր</span></h3><p><span data-t="i5d">Լավաշ հավով, սալաթով և լոլիկով։ Հարմար է վերցնել հետներդ։</span></p></li>
+        </ul>
+        <figure class="wrap-photo" style="margin-block:40px 0"><img src="img/wrap.webp" width="1362" height="1632" data-ta="alt:alt_wrap" alt="Լավաշով ռոլլ հավով, սալաթով և լոլիկով՝ կիսով չափ կտրած" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cakes" id="cakes">
+  <div class="wrap">
+    <div class="art" role="img" data-ta="aria-label:alt_choc" aria-label="Շոկոլադե կրեմ մոտիկից"></div>
+    <div class="txt">
+      <h2 class="h2"><span data-t="c_h">Տորթ ձեր տոնի համար</span></h2>
+      <p class="intro"><span data-t="c_in">Ծննդյան օր, հարսանիք, կնունք կամ մեծ ընտանեկան ընթրիք․ կպատրաստենք տորթ ձեր ճաշակով և հյուրերի քանակով։</span></p>
+      <ol class="steps">
+        <li><div><b><span data-t="s1">Զանգահարեք կամ գրեք</span></b><span data-t="s1d">Պատմեք, թե ինչ տոն է, քանի հոգու համար և որ օրվա։</span></div></li>
+        <li><div><b><span data-t="s2">Ընտրեք միջուկը և ձևավորումը</span></b><span data-t="s2d">Կքննարկենք համը, չափը և մակագրությունը։ Պատրաստի աշխատանքները կտեսնեք մեր Instagram-ում։</span></div></li>
+        <li><div><b><span data-t="s3">Վերցրեք ինքներդ կամ պատվիրեք առաքում</span></b><span data-t="s3d">Ժամը կհամաձայնեցնենք պատվերի ժամանակ։</span></div></li>
+      </ol>
+      <div class="actions">
+        <a class="btn gold" href="tel:+37433343310"><span data-t="b_cake">Պատվիրել տորթ</span></a>
+        <a class="btn line" href="https://www.instagram.com/eni_premium_bakery/" target="_blank" rel="noopener"><span data-t="b_ig">Մեր աշխատանքները Instagram-ում</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="party">
+  <div class="wrap">
+    <h2 class="h2"><span data-t="p_h">Ֆուրշետային հավաքածուներ</span></h2>
+    <p class="intro"><span data-t="p_in">Մինի-բուրգերներ, լավաշով ռոլլեր, կանապեներ և սենդվիչներ գեղեցիկ մատուցմամբ՝ գրասենյակի, ծննդյան օրվա կամ տանը հյուրեր ընդունելու համար։</span></p>
+    <div class="party-grid">
+      <figure class="tall"><img src="img/platter.webp" width="801" height="1023" data-ta="alt:alt_plat" alt="Փայտե տախտակ սենդվիչներով, մինի-բուրգերներով և կանապեներով" loading="lazy"></figure>
+      <div class="party-side">
+        <figure><img src="img/sliders.webp" width="1383" height="1683" data-ta="alt:alt_sl" alt="Մինի-բուրգերներ շամփուրների վրա ֆուրշետային սեղանին" loading="lazy"></figure>
+        <div class="note">
+          <p><span data-t="p_note">Ասեք, քանի հյուր կլինի և որ ժամին, մենք կառաջարկենք հավաքածու և կբերենք այն։</span></p>
+          <a class="btn dark" href="tel:+37433343310"><span data-t="b_party">Քննարկել ֆուրշետը</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2 class="h2"><span data-t="v_h">Սպասում ենք ձեզ Նորաշենում</span></h2>
+      <p class="intro"><span data-t="v_in">Հացատունը Աջափնյակում է, Նորաշեն թաղամասում։ Կարող եք հաց վերցնել տուն գնալիս կամ պատվիրել առաքում։</span></p>
+      <dl class="rows">
+        <div><dt><span data-t="r1">Հասցե</span></dt><dd><span data-t="r1v">Նորաշեն 39/1, Աջափնյակ, Երևան</span></dd></div>
+        <div><dt><span data-t="r2">Ժամեր</span></dt><dd><span data-t="r2v">Ամեն օր, 08:00–22:30</span></dd></div>
+        <div><dt><span data-t="r3">Հեռախոս</span></dt><dd><a href="tel:+37433343310">033 34 33 10</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/eni_premium_bakery/" target="_blank" rel="noopener">@eni_premium_bakery</a></dd></div>
+      </dl>
+      <div class="actions" style="margin-top:32px">
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Norashen+39%2F1+Yerevan" target="_blank" rel="noopener"><span data-t="b_route">Կառուցել երթուղի</span></a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe data-ta="title:map" title="Քարտեզ՝ Նորաշեն 39/1, Երևան" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Norashen+39%2F1,+Yerevan&amp;z=16&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#"><b>Eni</b></a>
+    <span><span data-t="ft_a">Նորաշեն 39/1, Երևան</span></span><span><span data-t="ft_h">Ամեն օր 08:00–22:30</span></span>
+    <a href="https://www.instagram.com/eni_premium_bakery/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn gold" href="tel:+37433343310"><span data-t="bar_call">Զանգահարել</span></a>
+  <a class="btn line" href="https://www.instagram.com/eni_premium_bakery/" target="_blank" rel="noopener">Instagram</a>
+</div>
+<script>(function(){var T={"hy": {"_title": "Eni Premium Bakery — հացատուն Նորաշենում, Երևան", "_desc": "Eni հացատուն Աջափնյակում՝ հաց, լավաշ, կարկանդակներ, խաչապուրի, պատվերով տորթեր և ֆուրշետ առաքումով։ Նորաշեն 39/1, հեռ. 033 34 33 10։", "top": "Eni Premium Bakery, դեպի վեր", "nav_l": "Բաժիններ", "n1": "Թխվածքներ", "n2": "Տորթեր պատվերով", "n3": "Ֆուրշետ", "n4": "Հասցե", "h1": "Մենք թխում ենք <em>երջանկություն<\/em>", "lead": "Հացատուն Նորաշենում։ Ամեն օր թարմ հաց, լավաշ, կարկանդակներ և խաչապուրի, իսկ տոնի համար՝ պատվերով տորթ կամ ֆուրշետ առաքումով։", "b_call": "Զանգահարել և պատվիրել", "b_menu": "Դիտել թխվածքները", "f1": "առանց հանգստյան օրերի", "f2a": "Նորաշեն 39/1", "f2": "Աջափնյակ, Երևան", "f3a": "Առաքում", "f3": "պատվերը՝ հեռախոսով", "cap_t": "Տորթեր պատվերով", "cap": "Համը, չափը և մակագրությունը կքննարկենք հեռախոսով", "alt_cake": "Շոկոլադե տորթի կտոր կրեմով ափսեի վրա", "m_h": "Ինչ ենք թխում ամեն օր", "m_in": "Ցուցափեղկի ամեն ինչ թխում ենք ինքներս։ Եթե շատ է պետք կամ որոշակի ժամի, զանգահարեք նախապես։", "i1": "Հաց", "i1d": "Թարմ հաց և բուլկիներ ամեն օր։", "i2": "Լավաշ", "i2d": "Բարակ հայկական լավաշ։", "i3": "Կարկանդակներ", "i3d": "Կարմրած փափուկ կարկանդակներ․ միջուկների մասին հարցրեք հացատանը։", "i4": "Խաչապուրի", "i4d": "Պանրով, նախաճաշին կամ արագ խորտիկի համար։", "i5": "Ռոլլեր", "i5d": "Լավաշ հավով, սալաթով և լոլիկով։ Հարմար է վերցնել հետներդ։", "alt_pir": "Կարմրած կարկանդակներ փայտե սկուտեղի վրա, կողքին՝ կաթ", "alt_wrap": "Լավաշով ռոլլ հավով, սալաթով և լոլիկով՝ կիսով չափ կտրած", "c_h": "Տորթ ձեր տոնի համար", "c_in": "Ծննդյան օր, հարսանիք, կնունք կամ մեծ ընտանեկան ընթրիք․ կպատրաստենք տորթ ձեր ճաշակով և հյուրերի քանակով։", "alt_choc": "Շոկոլադե կրեմ մոտիկից", "s1": "Զանգահարեք կամ գրեք", "s1d": "Պատմեք, թե ինչ տոն է, քանի հոգու համար և որ օրվա։", "s2": "Ընտրեք միջուկը և ձևավորումը", "s2d": "Կքննարկենք համը, չափը և մակագրությունը։ Պատրաստի աշխատանքները կտեսնեք մեր Instagram-ում։", "s3": "Վերցրեք ինքներդ կամ պատվիրեք առաքում", "s3d": "Ժամը կհամաձայնեցնենք պատվերի ժամանակ։", "b_cake": "Պատվիրել տորթ", "b_ig": "Մեր աշխատանքները Instagram-ում", "p_h": "Ֆուրշետային հավաքածուներ", "p_in": "Մինի-բուրգերներ, լավաշով ռոլլեր, կանապեներ և սենդվիչներ գեղեցիկ մատուցմամբ՝ գրասենյակի, ծննդյան օրվա կամ տանը հյուրեր ընդունելու համար։", "alt_plat": "Փայտե տախտակ սենդվիչներով, մինի-բուրգերներով և կանապեներով", "alt_sl": "Մինի-բուրգերներ շամփուրների վրա ֆուրշետային սեղանին", "p_note": "Ասեք, քանի հյուր կլինի և որ ժամին, մենք կառաջարկենք հավաքածու և կբերենք այն։", "b_party": "Քննարկել ֆուրշետը", "v_h": "Սպասում ենք ձեզ Նորաշենում", "v_in": "Հացատունը Աջափնյակում է, Նորաշեն թաղամասում։ Կարող եք հաց վերցնել տուն գնալիս կամ պատվիրել առաքում։", "r1": "Հասցե", "r1v": "Նորաշեն 39/1, Աջափնյակ, Երևան", "r2": "Ժամեր", "r2v": "Ամեն օր, 08:00–22:30", "r3": "Հեռախոս", "b_route": "Կառուցել երթուղի", "map": "Քարտեզ՝ Նորաշեն 39/1, Երևան", "ft_a": "Նորաշեն 39/1, Երևան", "ft_h": "Ամեն օր 08:00–22:30", "bar_call": "Զանգահարել"}, "ru": {"_title": "Eni Premium Bakery — пекарня в Норашене, Ереван", "_desc": "Пекарня Eni в Аджапняке: хлеб, лаваш, пирожки, хачапури, торты на заказ и фуршет с доставкой. Норашен 39/1, телефон 033 34 33 10.", "top": "Eni Premium Bakery, наверх", "nav_l": "Разделы", "n1": "Выпечка", "n2": "Торты на заказ", "n3": "Фуршет", "n4": "Адрес", "h1": "Мы выпекаем <em>счастье<\/em>", "lead": "Пекарня в Норашене. Каждый день свежий хлеб, лаваш, пирожки и хачапури, а к празднику — торт на заказ или фуршет с доставкой.", "b_call": "Позвонить и заказать", "b_menu": "Посмотреть выпечку", "f1": "без выходных", "f2a": "Норашен 39/1", "f2": "Аджапняк, Ереван", "f3a": "Доставка", "f3": "заказ по телефону", "cap_t": "Торты на заказ", "cap": "Вкус, размер и надпись обсудим по телефону", "alt_cake": "Кусок шоколадного торта с кремом на тарелке", "m_h": "Что печём каждый день", "m_in": "Всё, что на витрине, печём сами. Если нужно много или к определённому часу, позвоните заранее.", "i1": "Хлеб", "i1d": "Свежий хлеб и булочки каждый день.", "i2": "Лаваш", "i2d": "Тонкий армянский лаваш.", "i3": "Пирожки", "i3d": "Румяные сдобные пирожки, начинки спрашивайте в пекарне.", "i4": "Хачапури", "i4d": "С сыром, к завтраку или на перекус.", "i5": "Роллы", "i5d": "Лаваш с курицей, салатом и томатами. Удобно взять с собой.", "alt_pir": "Румяные пирожки на деревянном подносе, рядом молоко", "alt_wrap": "Ролл в лаваше с курицей, салатом и томатами, разрезанный пополам", "c_h": "Торт к вашему празднику", "c_in": "День рождения, свадьба, крестины или большой семейный ужин: соберём торт под ваш вкус и количество гостей.", "alt_choc": "Шоколадный крем крупным планом", "s1": "Позвоните или напишите", "s1d": "Расскажите, какой праздник, на сколько человек и к какому дню.", "s2": "Выберите начинку и оформление", "s2d": "Обсудим вкус, размер и надпись. Готовые работы можно посмотреть в нашем Instagram.", "s3": "Заберите сами или закажите доставку", "s3d": "Время договоримся при заказе.", "b_cake": "Заказать торт", "b_ig": "Наши работы в Instagram", "p_h": "Фуршетные наборы", "p_in": "Мини-бургеры, роллы из лаваша, канапе и сэндвичи на красивой подаче. Для офиса, дня рождения или встречи гостей дома.", "alt_plat": "Деревянная доска с сэндвичами, мини-бургерами и канапе", "alt_sl": "Мини-бургеры на шпажках на фуршетном столе", "p_note": "Скажите, сколько будет гостей и к какому часу, и мы предложим набор и привезём его.", "b_party": "Обсудить фуршет", "v_h": "Заходите в Норашен", "v_in": "Пекарня в Аджапняке, в микрорайоне Норашен. Можно заглянуть за хлебом по пути домой или заказать доставку.", "r1": "Адрес", "r1v": "Норашен 39/1, Аджапняк, Ереван", "r2": "Часы", "r2v": "Каждый день, 08:00–22:30", "r3": "Телефон", "b_route": "Построить маршрут", "map": "Карта: Норашен 39/1, Ереван", "ft_a": "Норашен 39/1, Ереван", "ft_h": "Каждый день 08:00–22:30", "bar_call": "Позвонить"}, "en": {"_title": "Eni Premium Bakery — bakery in Norashen, Yerevan", "_desc": "Eni bakery in Ajapnyak: bread, lavash, pirozhki, khachapuri, custom cakes and catering with delivery. Norashen 39/1, phone 033 34 33 10.", "top": "Eni Premium Bakery, back to top", "nav_l": "Sections", "n1": "Bakes", "n2": "Custom cakes", "n3": "Catering", "n4": "Find us", "h1": "We bake <em>happiness<\/em>", "lead": "A neighbourhood bakery in Norashen. Fresh bread, lavash, pirozhki and khachapuri every day, plus custom cakes and party platters with delivery.", "b_call": "Call to order", "b_menu": "See what we bake", "f1": "open every day", "f2a": "Norashen 39/1", "f2": "Ajapnyak, Yerevan", "f3a": "Delivery", "f3": "order by phone", "cap_t": "Custom cakes", "cap": "Flavour, size and inscription agreed by phone", "alt_cake": "Slice of chocolate layer cake on a plate", "m_h": "Baked every day", "m_in": "Everything in the window is baked here. If you need a lot, or need it by a certain time, call ahead.", "i1": "Bread", "i1d": "Fresh loaves and buns every day.", "i2": "Lavash", "i2d": "Thin Armenian flatbread.", "i3": "Pirozhki", "i3d": "Golden soft buns with fillings; ask in store what's on today.", "i4": "Khachapuri", "i4d": "Cheese bread for breakfast or a quick bite.", "i5": "Wraps", "i5d": "Lavash with chicken, lettuce and tomato. Easy to take away.", "alt_pir": "Golden pirozhki on a wooden tray with milk behind", "alt_wrap": "Chicken, lettuce and tomato lavash wrap cut in half", "c_h": "A cake for your celebration", "c_in": "Birthday, wedding, christening or a big family dinner: we make the cake to your taste and guest count.", "alt_choc": "Close-up of chocolate cream", "s1": "Call or message us", "s1d": "Tell us the occasion, how many guests and the date.", "s2": "Choose filling and design", "s2d": "We'll agree flavour, size and inscription. See finished cakes on our Instagram.", "s3": "Pick up or get it delivered", "s3d": "We'll set the time when you order.", "b_cake": "Order a cake", "b_ig": "Our cakes on Instagram", "p_h": "Catering platters", "p_in": "Mini burgers, lavash rolls, canapés and sandwiches, nicely presented. For the office, a birthday or guests at home.", "alt_plat": "Wooden board with sandwiches, mini burgers and canapés", "alt_sl": "Mini burgers on skewers on a buffet table", "p_note": "Tell us how many guests and what time, and we'll suggest a set and bring it over.", "b_party": "Plan your catering", "v_h": "Come by in Norashen", "v_in": "We're in Ajapnyak, in the Norashen neighbourhood. Drop in for bread on your way home, or order delivery.", "r1": "Address", "r1v": "Norashen 39/1, Ajapnyak, Yerevan", "r2": "Hours", "r2v": "Every day, 08:00–22:30", "r3": "Phone", "b_route": "Get directions", "map": "Map: Norashen 39/1, Yerevan", "ft_a": "Norashen 39/1, Yerevan", "ft_h": "Every day 08:00–22:30", "bar_call": "Call"}},L=['hy','ru','en'];
+function pick(){try{var s=localStorage.getItem('lang');if(L.indexOf(s)>-1)return s}catch(e){}
+var n=(navigator.language||'').slice(0,2);return L.indexOf(n)>-1?n:'hy'}
+function strip(s){return s.replace(/<[^>]+>/g,'')}
+function set(l){var d=T[l];document.documentElement.lang=l;
+document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(k in d)e.innerHTML=d[k]});
+document.querySelectorAll('[data-ta]').forEach(function(e){e.getAttribute('data-ta').split(';').forEach(function(p){var a=p.split(':');if(a[1] in d)e.setAttribute(a[0],strip(d[a[1]]))})});
+if(d._title)document.title=d._title;
+var m=document.querySelector('meta[name=description]');if(m&&d._desc)m.setAttribute('content',d._desc);
+document.querySelectorAll('.lang [data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l)});
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang [data-l]').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-l'))})});
+set(pick())})();</script>
+</body>
+</html>
